@@ -1,0 +1,6 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Avatar">
+<rect id="photo" width="32" height="32" rx="16" fill="#E0E2E7"/>
+<circle id="notif" cx="27" cy="27" r="6" fill="#3DA172" stroke-width="2" stroke="white"/>
+</g>
+</svg>
